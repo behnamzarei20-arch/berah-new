@@ -24,7 +24,9 @@
       22,
       23,
       25,
-      26
+      26,
+      28,
+      29
     ]
   },
   "origin": "قزوین",
@@ -2958,6 +2960,226 @@
       "van": 85820000,
       "nissan": 114800000,
       "sourcePage": 26,
+      "verified": true
+    },
+    {
+      "id": "p28-1",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "کنگاور",
+      "van": 52500000,
+      "nissan": 70000000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-2",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "سنقر",
+      "van": 54320000,
+      "nissan": 72800000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-3",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "صحنه",
+      "van": 56000000,
+      "nissan": 75600000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-4",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "بیستون",
+      "van": 59500000,
+      "nissan": 79800000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-5",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "کرمانشاه باختران",
+      "van": 63000000,
+      "nissan": 84000000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-6",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "هرسین",
+      "van": 66820000,
+      "nissan": 86800000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-7",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "کوزران کرمانشاه",
+      "van": 77000000,
+      "nissan": 102200000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-8",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "اسلام‌آباد غرب",
+      "van": 73500000,
+      "nissan": 98000000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-9",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "روانسر",
+      "van": 73500000,
+      "nissan": 98000000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-10",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "خسروی",
+      "van": 73500000,
+      "nissan": 99400000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-11",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "جوانرود",
+      "van": 77000000,
+      "nissan": 102200000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-12",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "پاوه",
+      "van": 80500000,
+      "nissan": 107800000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-13",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "سرپل ذهاب",
+      "van": 84000000,
+      "nissan": 112000000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-14",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "گیلان غرب",
+      "van": 87500000,
+      "nissan": 116200000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-15",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "شیخ صله",
+      "van": 89320000,
+      "nissan": 119000000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-16",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "قصر شیرین",
+      "van": 91000000,
+      "nissan": 121800000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-17",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "سومار",
+      "van": 91000000,
+      "nissan": 121800000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p28-18",
+      "origin": "قزوین",
+      "province": "کرمانشاه",
+      "destination": "پرویزخان",
+      "van": 92820000,
+      "nissan": 124600000,
+      "sourcePage": 28,
+      "verified": true
+    },
+    {
+      "id": "p29-1",
+      "origin": "قزوین",
+      "province": "کهگیلویه و بویراحمد",
+      "destination": "یاسوج",
+      "van": 115500000,
+      "nissan": 154000000,
+      "sourcePage": 29,
+      "verified": true
+    },
+    {
+      "id": "p29-2",
+      "origin": "قزوین",
+      "province": "کهگیلویه و بویراحمد",
+      "destination": "دوگنبدان",
+      "van": 119000000,
+      "nissan": 158200000,
+      "sourcePage": 29,
+      "verified": true
+    },
+    {
+      "id": "p29-3",
+      "origin": "قزوین",
+      "province": "کهگیلویه و بویراحمد",
+      "destination": "گچساران",
+      "van": 119000000,
+      "nissan": 158200000,
+      "sourcePage": 29,
+      "verified": true
+    },
+    {
+      "id": "p29-4",
+      "origin": "قزوین",
+      "province": "کهگیلویه و بویراحمد",
+      "destination": "دهدشت",
+      "van": 124320000,
+      "nissan": 165200000,
+      "sourcePage": 29,
       "verified": true
     }
   ]
