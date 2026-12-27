@@ -71,13 +71,18 @@ async function init(){
  }catch(e){reference=[]}
  try{
   const stored=localStorage.getItem(KEY);
-  if(stored!==null){const parsed=JSON.parse(stored);data=Array.isArray(parsed)?parsed:[]}
-  else{
+  if(stored!==null){
+   const parsed=JSON.parse(stored);
+   data=Array.isArray(parsed)?parsed:[];
+   // Older builds could persist an empty list before the reference dataset loaded.
+   // Recover the verified reference routes on those devices.
+   if(data.length===0&&reference.length>0)data=reference.map(x=>({...x}));
+  }else{
    const old=localStorage.getItem(OLD_KEY);
    if(old!==null){const parsed=JSON.parse(old);data=reference.map(x=>({...x}));if(Array.isArray(parsed))for(const item of parsed)if(validRoute(item)&&!data.some(x=>String(x.id)===String(item.id)))data.push(item)}
-   else data=reference;
-   localStorage.setItem(KEY,JSON.stringify(data));
+   else data=reference.map(x=>({...x}));
   }
+  localStorage.setItem(KEY,JSON.stringify(data));
  }catch(e){data=reference}
  render();
 }
