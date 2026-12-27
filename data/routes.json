@@ -1,0 +1,303 @@
+{
+  "title": "همسان‌سازی نرخ حمل و نقل کالای جاده‌ای سبک استان قزوین",
+  "year": 1405,
+  "source": {
+    "file": "نرخنامه کرایه ۱۴۰۵",
+    "page": 20,
+    "verifiedAgainstScan": true
+  },
+  "origin": "قزوین",
+  "currency": "IRR",
+  "routes": [
+    {
+      "id": "p20-1",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "اوشنیه",
+      "van": 82000000,
+      "nissan": 112000000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-2",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "اندیمشک",
+      "van": 105000000,
+      "nissan": 140000000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-3",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "سردشت اندیمشک",
+      "van": 106820000,
+      "nissan": 142800000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-4",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "دزفول",
+      "van": 105000000,
+      "nissan": 140000000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-5",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "ایذه",
+      "van": 105000000,
+      "nissan": 140000000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-6",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "شوش",
+      "van": 106820000,
+      "nissan": 142800000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-7",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "باغ ملک",
+      "van": 106820000,
+      "nissan": 142800000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-8",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "هفت تپه",
+      "van": 110320000,
+      "nissan": 147000000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-9",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "رامهرمز",
+      "van": 110320000,
+      "nissan": 147000000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-10",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "شوشتر",
+      "van": 110320000,
+      "nissan": 147000000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-11",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "مسجد سلیمان",
+      "van": 115500000,
+      "nissan": 154000000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-12",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "اهواز",
+      "van": 115500000,
+      "nissan": 154000000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-13",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "امیدیه",
+      "van": 115500000,
+      "nissan": 154000000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-14",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "هفتکل",
+      "van": 119000000,
+      "nissan": 159600000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-15",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "دشت آزادگان",
+      "van": 119000000,
+      "nissan": 159600000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-16",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "سوسنگرد",
+      "van": 119000000,
+      "nissan": 159600000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-17",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "خرمشهر",
+      "van": 119000000,
+      "nissan": 159600000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-18",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "شلمچه",
+      "van": 119000000,
+      "nissan": 159600000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-19",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "آبادان",
+      "van": 122200000,
+      "nissan": 163333333,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-20",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "چذابه",
+      "van": 124320000,
+      "nissan": 165200000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-21",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "رامشیر",
+      "van": 124320000,
+      "nissan": 165200000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-22",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "آغاجاری",
+      "van": 124320000,
+      "nissan": 165200000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-23",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "شادگان",
+      "van": 124320000,
+      "nissan": 165200000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-24",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "بندر ماهشهر",
+      "van": 124320000,
+      "nissan": 165200000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-25",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "بهبهان",
+      "van": 124320000,
+      "nissan": 165200000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-26",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "بندر امام خمینی",
+      "van": 119000000,
+      "nissan": 168000000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-27",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "هندیجان",
+      "van": 119000000,
+      "nissan": 168000000,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-28",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "سردشت بهبهان",
+      "van": 130666667,
+      "nissan": 172666667,
+      "sourcePage": 20,
+      "verified": true
+    },
+    {
+      "id": "p20-29",
+      "origin": "قزوین",
+      "province": "خوزستان",
+      "destination": "اروندکنار",
+      "van": 130666667,
+      "nissan": 172666667,
+      "sourcePage": 20,
+      "verified": true
+    }
+  ]
+}
