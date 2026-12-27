@@ -1,37 +1,134 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#146b5b"><meta name="description" content="نرخ‌نامه کرایه حمل بار سبک سال ۱۴۰۵">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#145b50">
+<meta name="description" content="جستجو و مدیریت نرخ‌های حمل بار سبک سال ۱۴۰۵">
 <link rel="manifest" href="./manifest.webmanifest">
 <title>نرخ‌نامه کرایه ۱۴۰۵</title>
 <style>
-:root{font-family:Tahoma,Arial,sans-serif;color:#172b27;background:#f3f7f5;font-synthesis:none}*{box-sizing:border-box}body{margin:0;min-height:100vh}.top{background:#146b5b;color:white;padding:22px max(16px,calc((100vw - 980px)/2));padding-bottom:26px}.top h1{font-size:21px;margin:0 0 7px}.top p{margin:0;color:#d9eee8;font-size:13px}.wrap{max-width:980px;margin:auto;padding:16px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.search{flex:1;min-width:190px;padding:13px 14px;border:1px solid #d5e1dc;border-radius:12px;background:white;font:inherit;font-size:14px;outline-color:#146b5b}.btn{border:0;border-radius:11px;padding:12px 15px;font:inherit;font-size:13px;cursor:pointer;background:#146b5b;color:white}.btn.light{background:white;color:#146b5b;border:1px solid #cbded6}.btn.danger{background:#a83d3d}.hint{font-size:12px;color:#64756f;margin:10px 2px 14px}.tablebox{background:white;border:1px solid #e0e9e5;border-radius:15px;overflow:hidden}table{width:100%;border-collapse:collapse}th,td{padding:13px 12px;text-align:right;border-bottom:1px solid #edf1ef;font-size:13px}th{background:#eaf3ef;color:#33594f;font-weight:700}tr:last-child td{border-bottom:0}.price{white-space:nowrap;font-variant-numeric:tabular-nums}.vehicle{font-size:11px;color:#667871;display:block;margin-bottom:4px}.empty{text-align:center;padding:35px 15px;color:#667871;font-size:13px}.empty strong{display:block;color:#264c41;margin-bottom:7px}.rowactions{display:flex;gap:6px}.small{padding:7px 9px;font-size:11px}.foot{font-size:11px;color:#778780;text-align:center;padding:20px}.modal{position:fixed;inset:0;background:#142b25a6;display:none;align-items:center;justify-content:center;padding:15px;z-index:5}.modal.open{display:flex}.panel{background:white;width:min(100%,480px);max-height:90vh;overflow:auto;border-radius:17px;padding:20px}.panel h2{font-size:17px;margin:0 0 16px}.field{display:block;margin:12px 0}.field span{display:block;font-size:12px;margin-bottom:6px;color:#52675f}.field input{width:100%;padding:12px;border:1px solid #d7e2dd;border-radius:10px;font:inherit}.actions{display:flex;gap:8px;margin-top:18px}.actions>*{flex:1}.stats{font-size:12px;color:#567067;margin:0 0 10px}@media(max-width:560px){th,td{padding:10px 7px;font-size:11px}.toolbar .btn{flex:1}.rowactions{flex-direction:column}.top h1{font-size:19px}}
-</style></head>
+:root{font-family:Tahoma,Arial,sans-serif;color:#19332e;background:#f4f7f5;font-synthesis:none;--green:#145b50;--green2:#e8f2ee;--line:#dce7e2;--muted:#667a73;--white:#fff}
+*{box-sizing:border-box}body{margin:0;min-height:100vh}.hero{background:linear-gradient(115deg,#104c43,#1b7665);color:white;padding:25px max(18px,calc((100vw - 1100px)/2)) 27px}.hero h1{font-size:23px;margin:0 0 8px}.hero p{margin:0;color:#d9eee8;font-size:13px}.wrap{max-width:1100px;margin:auto;padding:18px}.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:12px}.search{flex:1;min-width:220px}.control,input,select{font:inherit}.search,.filter,.field input{background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 14px;outline-color:var(--green);font-size:13px}.btn{border:0;border-radius:11px;padding:12px 15px;font:inherit;font-size:13px;cursor:pointer;background:var(--green);color:white}.btn.secondary{background:white;color:var(--green);border:1px solid #cbded6}.btn.danger{background:#a53e3e}.btn:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #5b9e8d;outline-offset:2px}.filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:12px 0 16px}.filter{width:100%;color:#28483f}.stats{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin:0 2px 10px}.data-note{background:#fff8e9;border:1px solid #f0dfb8;color:#705b2e;border-radius:12px;padding:11px 13px;font-size:12px;line-height:1.9;margin:12px 0 15px}.tablebox{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden}table{width:100%;border-collapse:collapse}th,td{text-align:right;padding:13px 12px;border-bottom:1px solid #edf1ef;font-size:13px}th{background:#edf4f1;color:#345a50;font-weight:700}tbody tr:last-child td{border-bottom:0}.route strong{display:block;font-size:13px}.route small{display:block;color:var(--muted);font-size:11px;margin-top:5px}.price{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700}.source{font-size:11px;color:var(--muted);white-space:nowrap}.actions{display:flex;gap:6px}.small{padding:7px 9px;font-size:11px}.empty{text-align:center;padding:35px 15px;color:var(--muted);font-size:13px}.empty strong{display:block;color:#264c41;margin-bottom:7px}.foot{text-align:center;color:#788981;font-size:11px;padding:18px 8px}.modal{position:fixed;inset:0;background:#102d27a8;display:none;align-items:center;justify-content:center;padding:15px;z-index:5}.modal.open{display:flex}.panel{background:#fff;width:min(100%,500px);max-height:92vh;overflow:auto;border-radius:17px;padding:20px;box-shadow:0 20px 70px #0003}.panel h2{font-size:17px;margin:0 0 15px}.field{display:block;margin:11px 0}.field span{display:block;font-size:12px;margin-bottom:6px;color:#52675f}.field input{width:100%}.modal-actions{display:flex;gap:8px;margin-top:18px}.modal-actions>*{flex:1}.hidden{display:none!important}.menu{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 13px}.tag{display:inline-block;background:var(--green2);color:#236253;border-radius:20px;padding:4px 8px;font-size:10px}
+@media(max-width:680px){.hero h1{font-size:20px}.wrap{padding:13px}.filters{grid-template-columns:1fr 1fr}.filters select:last-child{grid-column:1/-1}.tablebox{overflow-x:auto}table{min-width:620px}th,td{padding:11px 9px}.toolbar .btn{flex:1}.search{flex-basis:100%}}
+</style>
+</head>
 <body>
-<header class="top"><h1>نرخ‌نامه کرایه ۱۴۰۵</h1><p>جستجو و مدیریت نرخ حمل بار سبک · مبالغ به ریال</p></header>
+<header class="hero"><h1>نرخ‌نامه کرایه ۱۴۰۵</h1><p>جستجوی نرخ حمل بار سبک · وانت پیکان و نیسان وانت · مبالغ به ریال</p></header>
 <main class="wrap">
-<div class="toolbar"><input id="q" class="search" placeholder="جستجوی مبدأ، مقصد یا استان…" autocomplete="off"><button class="btn" id="add">＋ افزودن مسیر</button><button class="btn light" id="menu">مدیریت داده‌ها ▾</button></div>
-<div id="tools" class="toolbar" hidden><button class="btn light" id="export">خروجی پشتیبان</button><button class="btn light" id="import">ورود فایل پشتیبان</button><button class="btn light" id="clear">پاک‌کردن جستجو</button><input id="file" type="file" accept="application/json" hidden></div>
-<div class="stats" id="count"></div>
-<div class="tablebox"><table><thead><tr><th>مبدأ / مقصد</th><th><span class="vehicle">خودرو ۱</span>وانت</th><th><span class="vehicle">خودرو ۲</span>نیسان</th><th>مدیریت</th></tr></thead><tbody id="rows"></tbody></table><div id="empty" class="empty" hidden><strong>هنوز مسیری ثبت نشده است</strong>از «افزودن مسیر» برای ثبت اطلاعات معتبر نرخ‌نامه استفاده کنید.</div></div>
-<div class="hint">اطلاعاتی که اضافه یا اصلاح می‌کنید فقط روی همین دستگاه ذخیره می‌شود. برای انتقال به دستگاه دیگر، از خروجی پشتیبان استفاده کنید.</div>
-<div class="foot">نسخه اولیه · قابل نصب و استفاده آفلاین</div>
+  <div class="toolbar">
+    <input id="q" class="search" type="search" placeholder="جستجوی استان، مبدأ یا مقصد…" autocomplete="off" aria-label="جستجوی مسیر">
+    <button class="btn" id="add">＋ افزودن مسیر</button>
+    <button class="btn secondary" id="manage">مدیریت داده‌ها ▾</button>
+  </div>
+  <div id="menu" class="menu hidden">
+    <button class="btn secondary" id="export">خروجی پشتیبان JSON</button>
+    <button class="btn secondary" id="csv">دریافت فایل CSV</button>
+    <button class="btn secondary" id="import">بازیابی پشتیبان</button>
+    <button class="btn secondary" id="reset">بازگردانی نرخ‌های مرجع</button>
+    <input id="file" type="file" accept="application/json" hidden>
+  </div>
+  <div class="filters">
+    <select id="provinceFilter" class="filter" aria-label="فیلتر استان"><option value="">همه استان‌ها</option></select>
+    <select id="originFilter" class="filter" aria-label="فیلتر مبدأ"><option value="">همه مبدأها</option></select>
+    <select id="sort" class="filter" aria-label="ترتیب نمایش"><option value="province">ترتیب استان و مقصد</option><option value="origin">ترتیب مبدأ و مقصد</option><option value="van">کمترین نرخ وانت</option><option value="nissan">کمترین نرخ نیسان</option></select>
+  </div>
+  <div class="stats"><span id="count">در حال بارگذاری نرخ‌ها…</span><span id="scope" class="tag">سال ۱۴۰۵</span></div>
+  <div class="data-note" id="coverage">نرخ‌های مرجع با ذکر صفحه منبع نمایش داده می‌شوند. نرخ‌های تأییدنشده به‌صورت عدد حدسی وارد نشده‌اند.</div>
+  <section class="tablebox">
+    <table>
+      <thead><tr><th>مسیر حمل</th><th>وانت پیکان</th><th>نیسان وانت</th><th>منبع</th><th>مدیریت</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div id="empty" class="empty hidden"><strong>مسیری مطابق جستجو پیدا نشد</strong>عبارت جستجو یا فیلتر استان را تغییر دهید.</div>
+  </section>
+  <div class="foot">قابل نصب و استفاده آفلاین · اطلاعات و ویرایش‌های شخصی روی همین دستگاه ذخیره می‌شوند.</div>
 </main>
-<div class="modal" id="modal"><form class="panel" id="form"><h2 id="formtitle">افزودن مسیر</h2><input id="editid" type="hidden"><label class="field"><span>استان</span><input id="province" placeholder="مثلاً قزوین"></label><label class="field"><span>مبدأ</span><input id="origin" required placeholder="نام شهر مبدأ"></label><label class="field"><span>مقصد</span><input id="destination" required placeholder="نام شهر مقصد"></label><label class="field"><span>کرایه وانت (ریال)</span><input id="van" inputmode="numeric" placeholder="در صورت نامشخص بودن خالی بماند"></label><label class="field"><span>کرایه نیسان (ریال)</span><input id="nissan" inputmode="numeric" placeholder="در صورت نامشخص بودن خالی بماند"></label><div class="actions"><button class="btn" type="submit">ذخیره مسیر</button><button class="btn light" type="button" id="cancel">انصراف</button></div></form></div>
+<div class="modal" id="modal">
+<form class="panel" id="form">
+  <h2 id="formTitle">افزودن مسیر</h2><input id="editId" type="hidden">
+  <label class="field"><span>استان مقصد</span><input id="province" required placeholder="نام استان"></label>
+  <label class="field"><span>مبدأ</span><input id="origin" required placeholder="نام شهر مبدأ"></label>
+  <label class="field"><span>مقصد</span><input id="destination" required placeholder="نام شهر مقصد"></label>
+  <label class="field"><span>کرایه وانت پیکان (ریال)</span><input id="van" inputmode="numeric" placeholder="مثلاً ۸۲۰۰۰۰۰۰"></label>
+  <label class="field"><span>کرایه نیسان وانت (ریال)</span><input id="nissan" inputmode="numeric" placeholder="مثلاً ۱۱۲۰۰۰۰۰۰"></label>
+  <div class="modal-actions"><button class="btn" type="submit">ذخیره مسیر</button><button class="btn secondary" type="button" id="cancel">انصراف</button></div>
+</form>
+</div>
 <script>
-const KEY='ratebook-1405-v1';let data=[];const $=id=>document.getElementById(id);
-function load(){try{const v=JSON.parse(localStorage.getItem(KEY)||'[]');data=Array.isArray(v)?v:[]}catch{data=[]}}
+const KEY='ratebook-1405-v2',OLD_KEY='ratebook-1405-v1';
+const $=id=>document.getElementById(id);
+let data=[],reference=[];
+const faDigits='۰۱۲۳۴۵۶۷۸۹',arDigits='٠١٢٣٤٥٦٧٨٩';
+function normDigits(v){return String(v??'').replace(/[۰-۹]/g,d=>faDigits.indexOf(d)).replace(/[٠-٩]/g,d=>arDigits.indexOf(d)).replace(/[٬,\s]/g,'').trim()}
+function formatMoney(v){const n=Number(normDigits(v));return Number.isFinite(n)&&n>0?new Intl.NumberFormat('fa-IR').format(n):'—'}
+function escapeHtml(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function validRoute(x){return x&&typeof x==='object'&&String(x.origin||'').trim()&&String(x.destination||'').trim()}
 function save(){localStorage.setItem(KEY,JSON.stringify(data));render()}
-function digits(s){return String(s??'').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d))}
-function money(v){if(v===null||v===undefined||v==='')return '—';const n=Number(digits(v).replace(/[٬,\s]/g,''));return Number.isFinite(n)&&n>0?new Intl.NumberFormat('fa-IR').format(n):'—'}
-function render(){const q=$('q').value.trim().toLocaleLowerCase('fa');const list=data.filter(x=>[x.province,x.origin,x.destination].join(' ').toLocaleLowerCase('fa').includes(q));$('rows').innerHTML='';$('empty').hidden=list.length!==0;$('count').textContent='تعداد مسیرهای ثبت‌شده: '+new Intl.NumberFormat('fa-IR').format(data.length);
-for(const x of list){const tr=document.createElement('tr');const td=document.createElement('td');td.textContent=(x.province?x.province+' · ':'')+x.origin+' ← '+x.destination;tr.append(td);for(const v of [x.van,x.nissan]){const c=document.createElement('td');c.className='price';c.textContent=money(v);tr.append(c)}const a=document.createElement('td');a.innerHTML='<div class="rowactions"><button class="btn light small" data-edit>ویرایش</button><button class="btn danger small" data-del>حذف</button></div>';a.querySelector('[data-edit]').onclick=()=>openForm(x.id);a.querySelector('[data-del]').onclick=()=>{if(confirm('این مسیر حذف شود؟')){data=data.filter(y=>y.id!==x.id);save()}};tr.append(a);$('rows').append(tr)}}
-function openForm(id){const x=data.find(y=>y.id===id)||{};$('form').reset();$('editid').value=x.id||'';$('province').value=x.province||'';$('origin').value=x.origin||'';$('destination').value=x.destination||'';$('van').value=x.van||'';$('nissan').value=x.nissan||'';$('formtitle').textContent=id?'ویرایش مسیر':'افزودن مسیر';$('modal').classList.add('open')}
-$('form').onsubmit=e=>{e.preventDefault();const id=$('editid').value||String(Date.now());const clean=v=>{const s=digits(v).replace(/[٬,\s]/g,'').trim();return s&&Number(s)>0?String(Number(s)):''};const item={id,province:$('province').value.trim(),origin:$('origin').value.trim(),destination:$('destination').value.trim(),van:clean($('van').value),nissan:clean($('nissan').value)};const i=data.findIndex(x=>x.id===id);if(i<0)data.push(item);else data[i]=item;$('modal').classList.remove('open');save()};
-$('cancel').onclick=()=>$('modal').classList.remove('open');$('modal').onclick=e=>{if(e.target===$('modal'))$('modal').classList.remove('open')};$('add').onclick=()=>openForm();$('q').oninput=render;$('menu').onclick=()=>$('tools').hidden=!$('tools').hidden;$('clear').onclick=()=>$('q').value='';$('clear').onclick=()=>{$('q').value='';render()};
-$('export').onclick=()=>{const blob=new Blob([JSON.stringify({version:1,exportedAt:new Date().toISOString(),routes:data},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ratebook-1405-backup.json';a.click();URL.revokeObjectURL(a.href)};
-$('import').onclick=()=>$('file').click();$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const obj=JSON.parse(await f.text());const arr=Array.isArray(obj)?obj:obj.routes;if(!Array.isArray(arr))throw Error();if(confirm('اطلاعات فعلی با فایل پشتیبان جایگزین شود؟')){data=arr.filter(x=>x&&x.origin&&x.destination).map(x=>({...x,id:String(x.id||Date.now()+Math.random())}));save()}}catch{alert('فایل پشتیبان معتبر نیست')}e.target.value=''};
-$('clear').onclick=()=>{$('q').value='';render()};load();render();
+async function init(){
+ try{
+  const response=await fetch('./data/routes.json');if(!response.ok)throw Error('dataset');const source=await response.json();reference=Array.isArray(source.routes)?source.routes:[];
+ }catch(e){reference=[]}
+ try{
+  const stored=localStorage.getItem(KEY);
+  if(stored!==null){const parsed=JSON.parse(stored);data=Array.isArray(parsed)?parsed:[]}
+  else{
+   const old=localStorage.getItem(OLD_KEY);
+   if(old!==null){const parsed=JSON.parse(old);data=Array.isArray(parsed)&&parsed.length?parsed:reference}
+   else data=reference;
+   localStorage.setItem(KEY,JSON.stringify(data));
+  }
+ }catch(e){data=reference}
+ render();
+}
+function updateFilters(){
+ const provinces=[...new Set(data.map(x=>x.province).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fa'));
+ const origins=[...new Set(data.map(x=>x.origin).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fa'));
+ const setOptions=(el,items,first)=>{const old=el.value;el.innerHTML='<option value="">'+first+'</option>'+items.map(x=>'<option value="'+escapeHtml(x)+'">'+escapeHtml(x)+'</option>').join('');if(items.includes(old))el.value=old};
+ setOptions($('provinceFilter'),provinces,'همه استان‌ها');setOptions($('originFilter'),origins,'همه مبدأها');
+}
+function render(){
+ updateFilters();
+ const q=$('q').value.trim().toLocaleLowerCase('fa'),province=$('provinceFilter').value,origin=$('originFilter').value,sort=$('sort').value;
+ let list=data.filter(x=>(!province||x.province===province)&&(!origin||x.origin===origin)&&[x.province,x.origin,x.destination].join(' ').toLocaleLowerCase('fa').includes(q));
+ list.sort((a,b)=>sort==='van'?(Number(a.van||Infinity)-Number(b.van||Infinity)):sort==='nissan'?(Number(a.nissan||Infinity)-Number(b.nissan||Infinity)):sort==='origin'?(a.origin+a.destination).localeCompare(b.origin+b.destination,'fa'):(a.province+a.destination).localeCompare(b.province+b.destination,'fa'));
+ $('rows').innerHTML='';$('empty').classList.toggle('hidden',list.length>0);
+ $('count').textContent='نمایش '+new Intl.NumberFormat('fa-IR').format(list.length)+' از '+new Intl.NumberFormat('fa-IR').format(data.length)+' مسیر ثبت‌شده';
+ const verified=data.filter(x=>x.verified).length;
+ $('scope').textContent='سال ۱۴۰۵ · '+new Intl.NumberFormat('fa-IR').format(verified)+' نرخ مرجع';
+ $('coverage').textContent=reference.length?'داده مرجع فعلی: '+new Intl.NumberFormat('fa-IR').format(reference.length)+' مسیر از صفحه ۲۰ نرخ‌نامه. سایر صفحات تا بررسی دقیق ارقام وارد نشده‌اند. برای مسیرهای جدید، نرخ را فقط با مراجعه به نسخه اصلی ثبت کنید.':'فایل داده مرجع در دسترس نیست؛ می‌توانید از پشتیبان خود استفاده کنید یا مسیر معتبر را دستی ثبت کنید.';
+ for(const x of list){
+  const tr=document.createElement('tr');
+  const td=document.createElement('td');td.className='route';td.innerHTML='<strong>'+escapeHtml(x.origin)+' ← '+escapeHtml(x.destination)+'</strong><small>'+escapeHtml(x.province||'استان ثبت نشده')+'</small>';tr.append(td);
+  for(const key of ['van','nissan']){const c=document.createElement('td');c.className='price';c.textContent=formatMoney(x[key]);tr.append(c)}
+  const s=document.createElement('td');s.className='source';s.textContent=x.sourcePage?'صفحه '+new Intl.NumberFormat('fa-IR').format(x.sourcePage):'ثبت دستی';tr.append(s);
+  const a=document.createElement('td');a.innerHTML='<div class="actions"><button class="btn secondary small" data-edit>ویرایش</button><button class="btn danger small" data-delete>حذف</button></div>';
+  a.querySelector('[data-edit]').onclick=()=>openForm(x.id);a.querySelector('[data-delete]').onclick=()=>{if(confirm('این مسیر حذف شود؟')){data=data.filter(y=>y.id!==x.id);save()}};tr.append(a);$('rows').append(tr);
+ }
+}
+function openForm(id){
+ const x=data.find(y=>String(y.id)===String(id))||{};
+ $('form').reset();$('editId').value=x.id||'';$('province').value=x.province||'';$('origin').value=x.origin||'قزوین';$('destination').value=x.destination||'';$('van').value=x.van||'';$('nissan').value=x.nissan||'';
+ $('formTitle').textContent?id?'ویرایش مسیر':'افزودن مسیر':'افزودن مسیر';$('modal').classList.add('open');
+}
+$('form').onsubmit=e=>{
+ e.preventDefault();const id=$('editId').value||('manual-'+Date.now());
+ const clean=v=>{const s=normDigits(v);return s&&Number(s)>0?Number(s):null};
+ const item={id,province:$('province').value.trim(),origin:$('origin').value.trim(),destination:$('destination').value.trim(),van:clean($('van').value),nissan:clean($('nissan').value),verified:false,sourcePage:null};
+ const i=data.findIndex(x=>String(x.id)===String(id));if(i<0)data.push(item);else data[i]=item;
+ $('modal').classList.remove('open');save();
+};
+$('add').onclick=()=>openForm();$('cancel').onclick=()=>$('modal').classList.remove('open');
+$('modal').onclick=e=>{if(e.target===$('modal'))$('modal').classList.remove('open')};
+$('manage').onclick=()=>$('menu').classList.toggle('hidden');
+$('q').oninput=render;$('provinceFilter').onchange=render;$('originFilter').onchange=render;$('sort').onchange=render;
+$('export').onclick=()=>download('ratebook-1405-backup.json',JSON.stringify({version:2,exportedAt:new Date().toISOString(),routes:data},null,2),'application/json');
+$('csv').onclick=()=>{const rows=[['استان','مبدأ','مقصد','وانت (ریال)','نیسان (ریال)','صفحه منبع'],...data.map(x=>[x.province,x.origin,x.destination,x.van??'',x.nissan??'',x.sourcePage??''])];const csv='\ufeff'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');download('ratebook-1405.csv',csv,'text/csv;charset=utf-8')};
+function download(name,content,type){const url=URL.createObjectURL(new Blob([content],{type}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+$('import').onclick=()=>$('file').click();
+$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const obj=JSON.parse(await f.text()),arr=Array.isArray(obj)?obj:obj.routes;if(!Array.isArray(arr)||!arr.every(validRoute))throw Error();if(confirm('اطلاعات فعلی با فایل پشتیبان جایگزین شود؟')){data=arr.map((x,i)=>({...x,id:String(x.id||'import-'+Date.now()+'-'+i)}));save()}}catch(err){alert('فایل پشتیبان معتبر نیست یا ساختار آن قابل شناسایی نیست.')}e.target.value=''};
+$('reset').onclick=()=>{if(confirm('نرخ‌های مرجع جایگزین تمام تغییرات محلی شوند؟')){data=reference.map(x=>({...x}));save()}};
+init();
 if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
-</script></body></html>
+</script>
+</body></html>
