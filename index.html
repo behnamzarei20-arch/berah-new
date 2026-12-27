@@ -74,7 +74,7 @@ async function init(){
   if(stored!==null){const parsed=JSON.parse(stored);data=Array.isArray(parsed)?parsed:[]}
   else{
    const old=localStorage.getItem(OLD_KEY);
-   if(old!==null){const parsed=JSON.parse(old);data=Array.isArray(parsed)&&parsed.length?parsed:reference}
+   if(old!==null){const parsed=JSON.parse(old);data=reference.map(x=>({...x}));if(Array.isArray(parsed))for(const item of parsed)if(validRoute(item)&&!data.some(x=>String(x.id)===String(item.id)))data.push(item)}
    else data=reference;
    localStorage.setItem(KEY,JSON.stringify(data));
   }
@@ -109,7 +109,7 @@ function render(){
 function openForm(id){
  const x=data.find(y=>String(y.id)===String(id))||{};
  $('form').reset();$('editId').value=x.id||'';$('province').value=x.province||'';$('origin').value=x.origin||'قزوین';$('destination').value=x.destination||'';$('van').value=x.van||'';$('nissan').value=x.nissan||'';
- $('formTitle').textContent?id?'ویرایش مسیر':'افزودن مسیر':'افزودن مسیر';$('modal').classList.add('open');
+ $('formTitle').textContent=id?'ویرایش مسیر':'افزودن مسیر';$('modal').classList.add('open');
 }
 $('form').onsubmit=e=>{
  e.preventDefault();const id=$('editId').value||('manual-'+Date.now());
